@@ -32,14 +32,23 @@ Select: Tools > Board > Adafruit ItsyBitsy M4 (SAMD51)
 * Mac: Select: Tools > Port > Feather M4 Itsy Bitsy
 
 
-## Objective #2
-Let more people engage broader communities in performing and experiencing music through movement and light
+## Run the Blink Sketch to confirm configuration
+* Select: File > Examples > 01.Basics > Blink
+* Click the check-mark icon on the top-left of the IDE window to “Verify” the code compiles correctly. This may take a little while. 
+* You should get a message saying: Sketch uses 10704 bytes (x%) of program storage space. Maximum is xxxxx bytes.
 
-## Outcomes
-![](https://www.flickr.com/photos/185091197@N05/48938806767/in/dateposted-public/)
+## Compilation Issues
+If you get an alert that looks like
+<Cannot run program "{runtime.tools.arm-none-eabi-gcc.path}\bin\arm-non-eabi-g++">
+* Make sure you have installed the Arduino SAMD boards package, you need both Arduino & Adafruit SAMD board packages
 
-## Future
-Update Optron PCB to have 2 Vibration motor ports, 5VDC Optimize guitar neck Water-proof enclosure design Make guitar body host protected electronics
 
-## Resource List
-https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki https://docs.google.com/spreadsheets/d/1HyZ5SBtRqZCc-czrrO3Rv7OE1qSAPA4sA5xyrVpENjw/edit#gid=0
+## Manually bootloading
+If you ever get in a 'weird' spot with the bootloader, or you have uploaded code that crashes and doesn't auto-reboot into the bootloader, click the **RST** button **twice** (like a double-click)to get back into the bootloader.
+### The red LED will pulse, so you know that its in bootloader mode.
+Once it is in bootloader mode, you can select the newly created COM/Serial port and re-try uploading.
+
+You may need to go back and reselect the 'normal' USB serial port next time you want to use the normal upload.
+
+## Linux Setup
+[Linux Setup Link](https://learn.adafruit.com/adafruit-arduino-ide-setup/linux-setup#udev-rules)
