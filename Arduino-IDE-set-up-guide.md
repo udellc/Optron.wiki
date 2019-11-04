@@ -52,3 +52,4 @@ You may need to go back and reselect the 'normal' USB serial port next time you 
 
 ## Linux Setup
 [Linux Setup Link](https://learn.adafruit.com/adafruit-arduino-ide-setup/linux-setup#udev-rules)
+[Resource](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/setup)
