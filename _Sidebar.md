@@ -8,4 +8,5 @@
 * [IDE Setup](#)
 * [Sample Code](#)
 * [CAD](#)
+* [ArduinoIDE Setup](#)
 
