@@ -51,5 +51,5 @@ Once it is in bootloader mode, you can select the newly created COM/Serial port 
 You may need to go back and reselect the 'normal' USB serial port next time you want to use the normal upload.
 
 ## Linux Setup
-[Linux Setup Link](https://learn.adafruit.com/adafruit-arduino-ide-setup/linux-setup#udev-rules)
-[Resource](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/setup)
+* [Linux Setup Link](https://learn.adafruit.com/adafruit-arduino-ide-setup/linux-setup#udev-rules)
+* [Resource](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/setup)
