@@ -8,5 +8,5 @@
 * [IDE Setup](#)
 * [Sample Code](#)
 * [CAD](#)
-* [ArduinoIDE Setup](#)
+* [ArduinoIDE Setup](https://github.com/udellc/Optron/wiki/Arduino-IDE-set-up-guide)
 
