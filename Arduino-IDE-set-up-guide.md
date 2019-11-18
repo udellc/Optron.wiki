@@ -38,10 +38,15 @@ Select: Tools > Board > Adafruit ItsyBitsy M4 (SAMD51)
 * You should get a message saying: Sketch uses 10704 bytes (x%) of program storage space. Maximum is xxxxx bytes.
 
 ## Compilation Issues
-If you get an alert that looks like
+### If you get an alert that looks like
 <Cannot run program "{runtime.tools.arm-none-eabi-gcc.path}\bin\arm-non-eabi-g++">
 * Make sure you have installed the Arduino SAMD boards package, you need both Arduino & Adafruit SAMD board packages
-
+### If you get an alert that looks like
+<error: 'dtostrf' was not declared in this scope>
+* Make sure you have included "#include <avr/dtostrf.h>" in your "libraries/MPU6050/MPU6050.cpp" file
+### If you get an alert that looks like
+<'BGi' was not declared in this scope>
+* Make sure you include "#include "Headers.h"" in your M4_OptronSensorsFastLED6.24.19 file
 
 ## Manually bootloading
 If you ever get in a 'weird' spot with the bootloader, or you have uploaded code that crashes and doesn't auto-reboot into the bootloader, click the **RST** button **twice** (like a double-click)to get back into the bootloader.
