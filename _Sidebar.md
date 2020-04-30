@@ -5,7 +5,9 @@
 
 ### Assembly Guide
 * [General Resources](#)
-* [Sample Code](#)
 * [CAD](#)
 * [ArduinoIDE Setup](https://github.com/udellc/Optron/wiki/Arduino-IDE-set-up-guide)
 
+### Code
+* [Code Description](#)
+* [Sample Code](#)
