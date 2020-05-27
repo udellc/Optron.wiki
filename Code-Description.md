@@ -20,7 +20,7 @@
 `FastLED.setBrightness(10);`
 
 ## Program Flow Diagram
-Link
+[Flow Diagram](https://github.com/udellc/Optron/blob/master/Program%20Flow%20Diagram.png)
 
 ## Light Pattern Input && Serial Commands
 "BGi 20 20 20 0 169"
