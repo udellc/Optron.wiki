@@ -10,4 +10,4 @@
 
 ### Code
 * [Code Description](https://github.com/udellc/Optron/wiki/Code-Description)
-* [Sample Code](#)
+* [Sample Code](https://github.com/udellc/Optron/wiki/Sample-Code)
