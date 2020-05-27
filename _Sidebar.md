@@ -9,5 +9,5 @@
 * [ArduinoIDE Setup](https://github.com/udellc/Optron/wiki/Arduino-IDE-set-up-guide)
 
 ### Code
-* [Code Description](#)
+* [Code Description](https://github.com/udellc/Optron/wiki/Code-Description)
 * [Sample Code](#)
