@@ -29,7 +29,7 @@
 
 Then "20 20 20" are the RGB colors we want to use, the **range** is "0~255".
 
-"0 169" is the **start** position and the **length** of the light (patterns). 
+"0 169" is the **start** position and the **length** of the light (patterns). **Note** that the total length is 169
 
 ## Parameter Array Parsing
 **Using a dynamic array, store the instance in the array.**
